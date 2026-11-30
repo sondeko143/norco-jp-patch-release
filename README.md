@@ -52,10 +52,6 @@
 zip には BepInEx (MIT), UnityDoorstop (LGPL-2.1, `winhttp.dll`), HarmonyX・MonoMod・Mono.Cecil (MIT), BudouX (Apache License 2.0), Noto Serif JP (SIL Open Font License 1.1) を同梱しています。
 一覧と各ライセンスの全文は zip 内の `NorcoJP-third-party` フォルダ内にあります。
 
-## 連絡先
-
-誤訳や不具合に気づいた点があれば、[Bluesky](https://bsky.app/profile/sumirodon4.bsky.social) 等でお知らせください。
-
 ## 許可について
 
 開発元の Geography of Robots 様からメールで、非公式パッチとして公開する許可をいただいています。
