@@ -36,8 +36,7 @@
 
 ## 外し方
 
-- `winhttp.dll` を削除するか名前を変えると、パッチは動かなくなります。
-完全に消す場合のファイル一覧は `README-NorcoJP.txt` を参照してください。
+- `winhttp.dll` を削除して下さい
     - このパッチはゲーム内の中国語の言語スロットを流用しているため、パッチを外した状態でそのセーブを読み込むと中国語で表示されます。変更する場合は Settings の Language で選び直してください。
 
 ## 操作とフォント
@@ -51,7 +50,7 @@
 ## 同梱物とライセンス
 
 zip には BepInEx (MIT), UnityDoorstop (LGPL-2.1, `winhttp.dll`), HarmonyX・MonoMod・Mono.Cecil (MIT), BudouX (Apache License 2.0), Noto Serif JP (SIL Open Font License 1.1) を同梱しています。
-一覧と各ライセンスの全文は zip 内の `NorcoJP-third-party/THIRD-PARTY-NOTICES.txt` とその同じフォルダ内にあります。
+一覧と各ライセンスの全文は zip 内の `NorcoJP-third-party` フォルダ内にあります。
 
 ## 連絡先
 
